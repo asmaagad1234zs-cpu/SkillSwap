@@ -1,0 +1,9 @@
+# Local database credentials - never commit
+config/config.php
+.env
+
+# OS / editor files
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

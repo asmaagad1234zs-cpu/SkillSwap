@@ -1,0 +1,2 @@
+# Block all web access to this folder (it holds the database password).
+Require all denied
